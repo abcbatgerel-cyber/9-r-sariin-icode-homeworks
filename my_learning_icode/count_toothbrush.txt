@@ -1,0 +1,12 @@
+Start
+set tooluur = 0
+for tooluur = tooluur 1 to 10
+	if tooluur = 10 then
+		if amaa zailsan = true then
+			Display ingeed shudee ugaaj duuslaa
+		else
+			Display amaa zailj chadaagui baina
+		end if
+	end if
+end for
+End 

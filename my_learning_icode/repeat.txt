@@ -1,0 +1,119 @@
+start
+i = 1
+repeat
+	print i
+set i = i + 1
+until i > 10
+end for
+end
+
+
+start
+set i = "hello world"
+repeat
+    print i
+    set i = i + 1
+until i > 5
+end
+
+
+
+start
+set i = 5
+repeat
+	print i
+     set i = i - 1
+until i < 1
+end
+
+
+
+start
+	for i = 1 to 10 do
+		if tegsh too mod 2 = 0 then
+			display "1-ees 10 hurtelh tegsh toonuud bol" tegsh too
+		end if
+	end for		  
+end
+
+
+
+start
+sum = 0
+    for i = 1 to 5 do
+        sum + i
+    end for
+    display sum
+end
+
+
+start
+set correctPassword = "nuuts ug"
+    input password
+    while password != correctPassword do 
+		display nuuts ug buruu oruulsan baina
+		input password
+	end while
+	display zov baina
+end
+
+
+
+
+
+start
+   input word
+   while word != "stop"
+	display word
+	get stop
+   end while
+   display "program duussan"
+end
+
+start
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

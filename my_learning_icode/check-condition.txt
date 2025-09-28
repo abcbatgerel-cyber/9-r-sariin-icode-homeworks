@@ -1,0 +1,24 @@
+start
+set your-age
+if your-age >= 18
+	print 'ta 18 nasand hursen baina'
+else
+	print 'ta nasand hureegui baina'
+end if
+end
+
+
+
+start
+get write_number
+if write_number > 0 then
+	show "eyreg too baina "
+elif write_number = 0 then
+	show "ene ni 0 baina"
+else then
+	show "ene ni sorog too baina"
+end if
+end
+
+
+

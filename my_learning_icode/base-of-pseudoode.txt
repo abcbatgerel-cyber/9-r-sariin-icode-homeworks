@@ -1,0 +1,88 @@
+start
+get user-name
+print sain uu user-name
+end
+
+start
+get durtai ongo
+durtai ongo bol uneheer saikhan
+end
+
+start
+input number1
+input number2
+answer = input1 + input2
+display answer
+end
+
+begin
+get base
+get top
+get leftside
+get rightside
+answer = oroi + zuun tal + baruun tal + suuri
+print answer
+end
+
+
+begin
+get heden jil amidarsan be
+set neg-jil = 365
+    for how many_many_years_you_lived do 
+	set how_many_years_you-lived = one_year * how_many_years_you_lived
+		display ta how_many_years_you_lived jil amidarsan baina
+end for
+
+
+begin
+get what is your favorite city
+	print "tanii daraagiin ochih hot bol" what is your favorite city "baih bolno"
+end
+
+
+begin
+read obtain-the-radius-from-user
+	set pi too = 3.14
+	talbai = 3.14 * radius * radius
+		show talbai
+end
+
+
+start
+read chosen-animal
+read chosen-verb
+	show "negen" chosen-animal "amitan ni " chosen-verb "hiij baina"
+end
+
+
+begin
+read metr-from-length
+calculate metr-from-length = metr-from-length * 100
+	show metr-from-length
+end
+
+
+start
+set first-name
+set last-name
+	print "sain baina uu, " first-name "ovogtoi" last name
+end
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

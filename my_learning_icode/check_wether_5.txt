@@ -1,0 +1,9 @@
+start
+	set tooluur = 1
+
+	while tooluur <= 5 do	
+		display tooluur
+		tooluur = tooluur + 1
+	end while
+	display ingeed 5 bolchihloo doo
+end
